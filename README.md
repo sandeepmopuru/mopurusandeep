@@ -1,6 +1,6 @@
 # Sandeep Mopuru - finance portfolio
 
-**Open the portfolio: https://mopurusandeep98.github.io/mopurusandeep/**
+**Open the portfolio: https://sandeepmopuru.github.io/mopurusandeep/**
 
 Accounts receivable and general ledger work: sixteen tasks, each with its procedure, working paper and a reusable AI skill, a consolidated dashboard and a month-end tracker.
 
